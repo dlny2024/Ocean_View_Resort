@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Room Rates</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div>Ocean View Resort</div>
+  <nav id="nav">
+    <!-- dynamic nav built by JS based on role -->
+  </nav>
+</header>
+
+<main class="container">
+
+  <h2>Manage Room Rates</h2>
+  <section class="card">
+    <button id="loadRatesBtn">Load Rates</button>
+    <table id="ratesTable" class="table"></table>
+  </section>
+
+  <section class="card">
+    <h3>Update Rate</h3>
+    <form id="rateForm" class="grid" onsubmit="return false;">
+      <label>Room Type
+        <select id="rate_roomType">
+          <option value="STANDARD">Standard</option>
+          <option value="DELUXE">Deluxe</option>
+          <option value="SUITE">Suite</option>
+        </select>
+      </label>
+      <label>New Rate (LKR) <input id="rate_value" type="number" min="0" step="0.01" required></label>
+      <button type="submit">Update</button>
+      <span id="rateMsg" class="msg"></span>
+    </form>
+  </section>
+  
+</main>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

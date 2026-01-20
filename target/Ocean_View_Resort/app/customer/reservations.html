@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer — New Reservation</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div>Ocean View Resort</div>
+  <nav id="nav">
+    <!-- dynamic nav built by JS based on role -->
+  </nav>
+</header>
+
+<main class="container">
+
+  <h2>Make a Reservation</h2>
+  <form id="reservationForm" class="grid card" onsubmit="return false;">
+    <label>Reservation No
+      <input type="text" id="resNo" required maxlength="20" pattern="[A-Z0-9-]{4,20}">
+    </label>
+    <label>Guest Name
+      <input type="text" id="guestName" required minlength="2" maxlength="80">
+    </label>
+    <label>Address
+      <input type="text" id="address" required maxlength="120">
+    </label>
+    <label>Contact Number
+      <input type="tel" id="contact" required pattern="[0-9+\-]{7,15}">
+    </label>
+    <label>Room Type
+      <select id="roomType" required>
+        <option value="STANDARD">Standard</option>
+        <option value="DELUXE">Deluxe</option>
+        <option value="SUITE">Suite</option>
+      </select>
+    </label>
+    <label>Check-in Date
+      <input type="date" id="checkIn" required>
+    </label>
+    <label>Check-out Date
+      <input type="date" id="checkOut" required>
+    </label>
+    <div class="row">
+      <button type="submit">Save Reservation</button>
+      <span id="reserveMsg" class="msg"></span>
+    </div>
+  </form>
+  
+</main>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

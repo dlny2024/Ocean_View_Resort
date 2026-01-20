@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Reservations</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div>Ocean View Resort</div>
+  <nav id="nav">
+    <!-- dynamic nav built by JS based on role -->
+  </nav>
+</header>
+
+<main class="container">
+
+  <h2>All Reservations</h2>
+  <section class="card">
+    <button id="loadAllBtn">Load All</button>
+    <table id="resTable" class="table"></table>
+  </section>
+
+  <section class="card">
+    <h3>Update Reservation</h3>
+    <form id="updateResForm" class="grid" onsubmit="return false;">
+      <label>Reservation No <input id="u_resNo" required></label>
+      <label>Room Type
+        <select id="u_roomType">
+          <option value="STANDARD">Standard</option>
+          <option value="DELUXE">Deluxe</option>
+          <option value="SUITE">Suite</option>
+        </select>
+      </label>
+      <label>Check-in <input type="date" id="u_checkIn" required></label>
+      <label>Check-out <input type="date" id="u_checkOut" required></label>
+      <button type="submit">Apply</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h3>Delete Reservation</h3>
+    <input id="d_resNo" placeholder="Reservation No">
+    <button id="deleteBtn">Delete</button>
+    <span id="deleteMsg" class="msg"></span>
+  </section>
+  
+</main>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

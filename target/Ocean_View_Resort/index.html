@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean View Resort — Login</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="container small">
+    <h1>Ocean View Resort</h1>
+    <h2>Login</h2>
+    <form id="loginForm" class="card" onsubmit="return false;">
+      <label>Username
+        <input type="text" id="username" required>
+      </label>
+      <label>Password
+        <input type="password" id="password" required minlength="6">
+      </label>
+      <button type="submit">Login</button>
+      <p id="loginMsg" class="msg"></p>
+    </form>
+    <div class="help-link"><a href="help.html">Need help?</a></div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
